@@ -1,0 +1,15 @@
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+aures_venv/
+.env
+.DS_Store
+*.sqlite3
+*.log
+.idea/
+.vscode/
+docparse_venv/
